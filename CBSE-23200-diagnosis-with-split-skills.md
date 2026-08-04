@@ -36,3 +36,8 @@ This is a **capacity/design problem on the consumer side**, not a KV-engine defe
 3. **Correlate with the KV-side write rate** into `onea` around 01:30 UTC (07:00 IST) — if there's a recurring burst (e.g., start-of-trading-day TCA writes), that's the trigger; staggering/throttling that burst, or scaling CBAS ingestion parallelism ahead of it, is a workaround short of the link-splitting fix.
 4. **Stopgap**: alert on `kv_ep_checkpoint_memory_bytes` or `mem_used` approaching the high watermark for `onea` specifically, so the link can be proactively paused before resident ratio collapses — cheaper than a full temp-OOM event.
 5. Next time this happens, collect a **3-node cbcollect_info with a working cbstats path** (fix whatever caused the port-detection failure in this bundle) plus CBAS JVM GC logs, so `items_remaining`/backfill state can be confirmed directly instead of inferred.
+
+## Claude Usage:
+
+<img width="507" height="906" alt="Screenshot 2026-08-03 at 5 32 33 PM" src="https://github.com/user-attachments/assets/d78fae26-661b-41f4-9615-1532b295df17" />
+
