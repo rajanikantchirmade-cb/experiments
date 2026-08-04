@@ -120,3 +120,9 @@ triggered by a different underlying bug.
 - Confirm with Analytics engineering whether a known issue matches this
   channel-lifecycle signature, and whether a fix/workaround exists in a later
   Analytics release.
+
+## Claude Usage :
+
+<img width="519" height="768" alt="Screenshot 2026-08-03 at 3 38 35 PM" src="https://github.com/user-attachments/assets/187ccc3b-e39c-4122-b23e-05411cbc73b9" />
+
+<img width="519" height="768" alt="Screenshot 2026-08-03 at 4 14 38 PM" src="https://github.com/user-attachments/assets/faf5ba0d-6474-4e67-88d5-5b634e161a95" />
