@@ -269,6 +269,11 @@ All data extracted from collectinfo package captured 2026-07-01 10:27:57 UTC:
 - Resident ratio: `diag.log` (bucket stats section)
 - Bucket NOT READY state: `diag.log` (node state transitions 07:14:21-29 UTC)
 
+## Claude Usage:
+
+<img width="507" height="924" alt="Screenshot 2026-08-03 at 6 00 28 PM" src="https://github.com/user-attachments/assets/922d8963-a84e-4fd5-9c21-fb312996c871" />
+
+
 ---
 
 **Report Generated**: 2026-08-03  
